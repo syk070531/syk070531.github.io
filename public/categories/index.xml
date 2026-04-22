@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Categories on 🏆 我的刷题战神榜</title>
+    <link>http://localhost:1313/categories/</link>
+    <description>Recent content in Categories on 🏆 我的刷题战神榜</description>
+    <generator>Hugo</generator>
+    <language>zh</language>
+    <lastBuildDate>Tue, 21 Apr 2026 12:00:00 +0800</lastBuildDate>
+    <atom:link href="http://localhost:1313/categories/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>CF</title>
+      <link>http://localhost:1313/categories/cf/</link>
+      <pubDate>Tue, 21 Apr 2026 12:00:00 +0800</pubDate>
+      <guid>http://localhost:1313/categories/cf/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Luogu</title>
+      <link>http://localhost:1313/categories/luogu/</link>
+      <pubDate>Mon, 20 Apr 2026 12:00:00 +0800</pubDate>
+      <guid>http://localhost:1313/categories/luogu/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>QOJ</title>
+      <link>http://localhost:1313/categories/qoj/</link>
+      <pubDate>Wed, 15 Apr 2026 12:00:00 +0800</pubDate>
+      <guid>http://localhost:1313/categories/qoj/</guid>
+      <description></description>
+    </item>
+  </channel>
+</rss>
